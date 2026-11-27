@@ -1,0 +1,40 @@
+.bases-filter-controls-toggle {
+  flex: 0 0 auto;
+}
+
+.bases-filter-controls-toggle.is-active {
+  color: var(--text-accent);
+}
+
+.filter-statement.bases-filter-controls-disabled .filter-expression > :not(.filter-row-actions),
+.filter-statement.bases-filter-controls-disabled > .filter-row-error {
+  opacity: 0.45;
+}
+
+.filter-statement.bases-filter-controls-disabled .filter-expression {
+  background-color: transparent;
+}
+
+.filter-row > .conjunction.bases-filter-controls-conjunction {
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: var(--size-2-1);
+  box-sizing: border-box;
+  min-height: var(--input-height);
+  padding: var(--size-2-1) var(--size-2-2);
+  color: var(--text-normal);
+  background-color: var(--background-modifier-form-field);
+  border: 1px solid var(--background-modifier-border);
+  border-radius: var(--radius-s);
+  transition: border-color var(--anim-duration-fast), background-color var(--anim-duration-fast);
+}
+
+.filter-row > .conjunction.bases-filter-controls-conjunction:hover,
+.filter-row > .conjunction.bases-filter-controls-conjunction:focus-visible {
+  color: var(--text-accent);
+  background-color: var(--background-modifier-hover);
+  border-color: var(--text-accent);
+  outline: none;
+}

@@ -1,0 +1,9 @@
+{
+  "id": "bases-filter-controls",
+  "name": "Bases Filter Controls",
+  "version": "1.0.0",
+  "minAppVersion": "1.12.4",
+  "description": "Toggle individual Bases filter rows and switch filter groups between AND and OR.",
+  "author": "Local",
+  "isDesktopOnly": false
+}
